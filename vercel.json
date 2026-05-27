@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "destination": "https://www.linkedin.com/in/reinvanhaaren/",
+      "permanent": false
+    },
+    {
       "source": "/:path*",
       "destination": "https://www.linkedin.com/in/reinvanhaaren/",
       "permanent": false
